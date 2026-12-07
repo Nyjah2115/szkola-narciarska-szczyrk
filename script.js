@@ -1,4 +1,4 @@
-// Szkółka Puch — wolni instruktorzy w ferie 2027 (dane przykładowe, takie same przy każdym wejściu)
+// Szkoła Narciarska Szczyrk — wolni instruktorzy w ferie 2027 (dane przykładowe, takie same przy każdym wejściu)
 (() => {
   const DNI = ["Niedziela", "Poniedziałek", "Wtorek", "Środa", "Czwartek", "Piątek", "Sobota"];
   const DNI_K = ["nd", "pn", "wt", "śr", "czw", "pt", "sob"];
