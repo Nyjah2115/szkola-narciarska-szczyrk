@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Szkółka narciarska Puch — Szczyrk</title>
+<meta name="description" content="Szkółka narciarska w Szczyrku. Lekcje dla dzieci od 3 lat i dorosłych. Wolni instruktorzy w ferie 2027 — zarezerwuj godzinę online.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="pasek">
+  <div class="pasek-wew">
+    <a href="tel:+48600000000">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      +48 600 000 000</a>
+    <span class="pasek-godz">Biuro przy dolnej stacji wyciągu · codziennie 8:30–16:00</span>
+    <a class="pasek-mail" href="mailto:szkola@twojadomena.pl">szkola@twojadomena.pl</a>
+  </div>
+</div>
+
+<header class="nag" id="nag">
+  <div class="nag-wew">
+    <a class="logo" href="#">
+      <span class="logo-puch">Puch</span>
+      <span class="logo-pod">szkółka narciarska<br>Szczyrk</span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#grafik" class="akt">Ferie 2027</a>
+      <a href="#lekcje">Lekcje</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#instruktorzy">Instruktorzy</a>
+      <a href="#wypozyczalnia">Wypożyczalnia</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn btn-pom nag-btn" href="#grafik">Zarezerwuj instruktora</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/stok-m.jpg">
+    <img class="hero-foto" src="img/stok.jpg" alt="Instruktor uczy dwoje dzieci jazdy na nartach na stoku">
+  </picture>
+  <div class="hero-tekst">
+    <h1>Szkółka narciarska<br>w Szczyrku</h1>
+    <p>Uczymy dzieci od 3 lat i dorosłych od zera. Lekcje indywidualne, sprzęt wypożyczysz na miejscu, a zbiórka jest przy kasie wyciągu.</p>
+    <div class="hero-btny">
+      <a class="btn btn-pom" href="#grafik">Zarezerwuj instruktora</a>
+      <a class="btn btn-bialy" href="#cennik">Cennik</a>
+    </div>
+  </div>
+</section>
+
+<section class="grafik" id="grafik">
+  <div class="wew">
+    <div class="grafik-nag">
+      <div>
+        <h2>Wolni instruktorzy w&nbsp;ferie&nbsp;2027</h2>
+        <p>Wybierz dzień i godzinę. Lekcja trwa godzinę albo dwie, płacisz na miejscu po zajęciach.</p>
+      </div>
+      <dl class="ceny-mini">
+        <div><dt>1 godzina</dt><dd>190 zł</dd></div>
+        <div><dt>2 godziny</dt><dd>360 zł</dd></div>
+        <div><dt>druga osoba</dt><dd>+50 zł/h</dd></div>
+      </dl>
+    </div>
+
+    <div class="dni-ramka">
+      <button class="dni-strz lewo" data-strz="-1" aria-label="Wcześniejsze dni">‹</button>
+      <div class="dni" id="dni" role="tablist" aria-label="Dzień ferii"></div>
+      <button class="dni-strz prawo" data-strz="1" aria-label="Późniejsze dni">›</button>
+    </div>
+
+    <div class="dzien-info">
+      <p id="dzienTytul">Poniedziałek, 18 stycznia</p>
+      <ul class="legenda">
+        <li><i class="kw kw-wolne"></i>wolne</li>
+        <li><i class="kw kw-zajete"></i>zajęte</li>
+      </ul>
+    </div>
+    <div class="instr" id="instr"></div>
+  </div>
+</section>
+
+<section class="lekcje" id="lekcje">
+  <div class="wew">
+    <h2 class="h2">Lekcje</h2>
+    <p class="sek-opis">Zajęcia zaczynamy na łagodnym stoku z taśmą, a na wyciąg wjeżdżamy dopiero wtedy, gdy dziecko pewnie hamuje pługiem.</p>
+    <div class="lekcje-uklad">
+      <img src="img/dziecko.jpg" alt="Dziecko zjeżdża na nartach po lekcji" loading="lazy">
+      <div class="lekcje-lista">
+        <div class="lek">
+          <h3>Lekcja indywidualna</h3>
+          <p>Dla 1 albo 2 osób, od 3 lat. Instruktor zajmuje się tylko Wami, więc najszybciej widać postępy.</p>
+          <span class="lek-cena">od 190 zł / godz.</span>
+        </div>
+        <div class="lek">
+          <h3>Przedszkole narciarskie</h3>
+          <p>Dzieci 3–6 lat, grupy do 5 osób, 5 dni po 2 godziny. Zabawy na śniegu, tor z bramkami i dyplom na koniec.</p>
+          <span class="lek-cena">890 zł / 5 dni</span>
+        </div>
+        <div class="lek">
+          <h3>Grupa dla dzieci 7–12 lat</h3>
+          <p>Do 6 osób w grupie, 5 dni po 2 godziny. W piątek przejazd slalomem na czas i medale.</p>
+          <span class="lek-cena">790 zł / 5 dni</span>
+        </div>
+        <div class="lek">
+          <h3>Snowboard</h3>
+          <p>Od 8 lat i dla dorosłych. Pierwsza lekcja to nauka upadania, wstawania i jazdy na krawędzi.</p>
+          <span class="lek-cena">od 190 zł / godz.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cennik" id="cennik">
+  <div class="wew">
+    <h2 class="h2">Cennik ferie 2027</h2>
+    <p class="sek-opis">Płacisz na miejscu po zajęciach, gotówką, kartą albo BLIK-iem. Skipass kupujesz osobno w kasie wyciągu.</p>
+    <div class="cennik-uklad">
+      <table class="tab">
+        <thead><tr><th>Lekcje indywidualne</th><th>1 godz.</th><th>2 godz.</th></tr></thead>
+        <tbody>
+          <tr><td>1 osoba</td><td>190 zł</td><td>360 zł</td></tr>
+          <tr><td>2 osoby</td><td>240 zł</td><td>460 zł</td></tr>
+          <tr><td>Pakiet 5 × 1 godz., 1 osoba</td><td colspan="2">890 zł</td></tr>
+        </tbody>
+      </table>
+      <table class="tab">
+        <thead><tr><th>Grupy (5 dni po 2 godz.)</th><th colspan="2">cena</th></tr></thead>
+        <tbody>
+          <tr><td>Przedszkole narciarskie 3–6 lat</td><td colspan="2">890 zł</td></tr>
+          <tr><td>Dzieci 7–12 lat</td><td colspan="2">790 zł</td></tr>
+          <tr><td>Rodzeństwo, drugie dziecko</td><td colspan="2">−10%</td></tr>
+        </tbody>
+      </table>
+      <table class="tab" id="wypozyczalnia">
+        <thead><tr><th>Wypożyczalnia</th><th>dzień</th><th>5 dni</th></tr></thead>
+        <tbody>
+          <tr><td>Narty, buty, kijki – dziecko</td><td>60 zł</td><td>250 zł</td></tr>
+          <tr><td>Narty, buty, kijki – dorosły</td><td>90 zł</td><td>380 zł</td></tr>
+          <tr><td>Deska i buty snowboardowe</td><td>90 zł</td><td>380 zł</td></tr>
+          <tr><td>Kask</td><td>15 zł</td><td>60 zł</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cennik-dopisek">Sprzęt dobieramy przed lekcją w wypożyczalni obok biura. Dzieci i młodzież do 16 lat muszą jeździć w kasku, tak mówi ustawa.</p>
+  </div>
+</section>
+
+<section class="instruktorzy" id="instruktorzy">
+  <div class="wew instr-uklad">
+    <div>
+      <h2 class="h2">Instruktorzy</h2>
+      <p class="sek-opis">Wszyscy mają uprawnienia instruktora SITN PZN i kurs pierwszej pomocy. Dzieci najmłodsze uczą tylko ci, którzy pracują z nimi od lat.</p>
+      <img src="img/wyciag.jpg" alt="Dolna stacja wyciągu krzesełkowego" loading="lazy">
+    </div>
+    <ul class="instr-lista" id="instrLista"></ul>
+  </div>
+</section>
+
+<section class="opinie" id="opinie">
+  <div class="wew">
+    <div class="opinie-nag">
+      <h2 class="h2">Opinie rodziców</h2>
+      <p class="ocena"><b>4,9</b> ★★★★★ · 214 opinii w Google</p>
+    </div>
+    <div class="opinie-lista">
+      <figure><blockquote>„Zuzia płakała na pierwszej lekcji, a w piątek zjechała sama z góry. Pani Kasia ma do dzieci anielską cierpliwość.”</blockquote><figcaption>Agnieszka, mama 5-letniej Zuzi</figcaption></figure>
+      <figure><blockquote>„Zarezerwowałem lekcję wieczorem przez stronę, bez dzwonienia. Rano Michał już na nas czekał przy kasie.”</blockquote><figcaption>Piotr, tata Antka i Igi</figcaption></figure>
+      <figure><blockquote>„Pierwszy raz na nartach w wieku 38 lat. Po trzech godzinach z Tomkiem zjeżdżałam z czerwonej trasy.”</blockquote><figcaption>Magda, kurs dla dorosłych</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wew kontakt-uklad">
+    <div>
+      <h2 class="h2">Gdzie się spotykamy</h2>
+      <p class="sek-opis">Biuro i wypożyczalnia są przy dolnej stacji wyciągu, 20 metrów od kasy. Przyjdź 15 minut przed lekcją, żeby spokojnie dobrać sprzęt.</p>
+      <dl class="dane">
+        <div><dt>Telefon</dt><dd><a href="tel:+48600000000">+48 600 000 000</a></dd></div>
+        <div><dt>Biuro</dt><dd>codziennie 8:30–16:00</dd></div>
+        <div><dt>Adres</dt><dd>ul. Przykładowa 1, 43-370 Szczyrk</dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:szkola@twojadomena.pl">szkola@twojadomena.pl</a></dd></div>
+      </dl>
+      <a class="btn btn-pom" href="#grafik">Zarezerwuj instruktora</a>
+    </div>
+    <div class="faq">
+      <h3>Częste pytania</h3>
+      <details open><summary>Od ilu lat dziecko może zacząć?</summary><p>Od 3 lat, na lekcji indywidualnej albo w przedszkolu narciarskim. Pierwsza lekcja trwa wtedy godzinę, dłużej maluchy nie wytrzymują.</p></details>
+      <details><summary>Co zabrać na pierwszą lekcję?</summary><p>Kombinezon albo kurtkę i spodnie narciarskie, rękawice, gogle i ciepłe skarpety. Narty, buty i kask wypożyczysz u nas.</p></details>
+      <details><summary>Co jeśli będzie zła pogoda?</summary><p>Przy wichurze albo zamkniętym wyciągu przenosimy lekcję na inny dzień bez dopłaty albo oddajemy pieniądze.</p></details>
+      <details><summary>Czy mogę odwołać rezerwację?</summary><p>Tak, bez kosztów do 18:00 dzień przed lekcją. Wystarczy SMS albo telefon.</p></details>
+      <details><summary>Czy rodzic może patrzeć?</summary><p>Tak, przy stoku z taśmą jest ławka. Przy starszych dzieciach prosimy zostawić instruktorowi pierwsze pół godziny.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="stopka">
+  <div class="wew stopka-uklad">
+    <span class="logo-puch">Puch</span>
+    <p>Koncept strony. Nazwa, ceny, opinie i dane kontaktowe są przykładowe. Zdjęcia: Pexels.</p>
+  </div>
+</footer>
+
+<div class="dol-pasek">
+  <a href="tel:+48600000000">Zadzwoń</a>
+  <a href="#grafik" class="dol-gl">Zarezerwuj</a>
+</div>
+
+<div class="okno" id="okno" hidden>
+  <div class="okno-tlo" data-zamknij></div>
+  <div class="okno-karta" role="dialog" aria-modal="true" aria-labelledby="oknoTyt">
+    <button class="okno-x" data-zamknij aria-label="Zamknij">×</button>
+    <form id="form" autocomplete="off">
+      <p class="okno-et" id="oknoEt">Lekcja z Kasią</p>
+      <h3 class="okno-tyt" id="oknoTyt">Sobota, 30 stycznia, 10:00</h3>
+      <div class="wybor" id="dlugosc">
+        <label><input type="radio" name="h" value="1" checked><span><b>1 godzina</b><em>190 zł</em></span></label>
+        <label id="dwieH"><input type="radio" name="h" value="2"><span><b>2 godziny</b><em>360 zł</em></span></label>
+      </div>
+      <div class="pola">
+        <label>Kto jedzie?
+          <select name="kto">
+            <option>Dziecko 3–6 lat</option><option selected>Dziecko 7–12 lat</option><option>Nastolatek</option><option>Dorosły</option><option>Dwie osoby</option>
+          </select>
+        </label>
+        <label>Jak jeździ?
+          <select name="poziom">
+            <option>Pierwszy raz na nartach</option><option>Zjeżdża pługiem</option><option>Jeździ, chce poprawić technikę</option>
+          </select>
+        </label>
+        <label>Imię i nazwisko<input name="imie" required autocomplete="off"></label>
+        <label>Telefon<input name="tel" type="tel" required autocomplete="off" inputmode="tel"></label>
+      </div>
+      <button class="btn btn-pom btn-cala" type="submit">Rezerwuję</button>
+      <p class="okno-maly">Płatność na miejscu. Odwołanie bez kosztów do 18:00 dzień wcześniej.</p>
+    </form>
+    <div class="gotowe" id="gotowe" hidden>
+      <div class="gotowe-ok" aria-hidden="true">✓</div>
+      <h3 class="okno-tyt" id="gotoweTyt">Zarezerwowane</h3>
+      <p id="gotoweTekst"></p>
+      <button class="btn btn-pom btn-cala" data-zamknij type="button">Zamknij</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
